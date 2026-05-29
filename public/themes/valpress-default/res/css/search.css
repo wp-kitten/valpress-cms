@@ -1,0 +1,35 @@
+.search-hero {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    padding: 60px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.search-hero::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: url('https://images.unsplash.com/photo-1507413245164-6160d8298b31?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80') center/cover no-repeat;
+    opacity: 0.05;
+}
+
+.search-hero .container {
+    position: relative;
+    z-index: 1;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 100px 20px;
+    background: white;
+    border-radius: 20px;
+}
+
+.empty-state-icon {
+    font-size: 80px;
+    color: #e2e8f0;
+    margin-bottom: 30px;
+}

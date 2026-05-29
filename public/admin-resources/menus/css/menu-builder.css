@@ -1,0 +1,105 @@
+.nested-sortable {
+    min-height: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+#menu-editor.nested-sortable:empty {
+    border: 1px dashed #ccc;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    border-radius: 4px;
+    background: rgba(0, 0, 0, 0.02);
+    min-height: 50px;
+    display: block;
+}
+
+.menu-item-children:empty {
+    display: none;
+    border: none;
+}
+
+/* Show empty containers only when an item is being dragged, so we have a drop target */
+.ghost .menu-item-children:empty,
+.sortable-drag .menu-item-children:empty,
+.sortable-chosen .menu-item-children:empty {
+    display: block;
+    min-height: 50px;
+    border: 1px dashed #ccc;
+    margin-top: 5px;
+}
+
+.menu-item-wrapper {
+    margin-bottom: 10px;
+}
+
+.menu-item-handle {
+    cursor: default;
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 10px 15px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    position: relative;
+    z-index: 2;
+}
+
+.drag-handle {
+    cursor: move;
+    padding: 5px;
+    margin: -5px;
+}
+
+.menu-item-handle:hover {
+    border-color: #bbb;
+    background-color: #f9f9f9;
+}
+
+.menu-item-children {
+    margin-left: 40px;
+    min-height: 5px;
+    border-left: 2px dashed #ddd;
+    padding-left: 10px;
+}
+
+.menu-item-children:empty {
+    display: none;
+    border: none;
+}
+
+/* Show empty containers only when an item is being dragged, so we have a drop target */
+.is-dragging .menu-item-children:empty {
+    display: block;
+    min-height: 50px;
+    border: 1px dashed #ccc;
+    margin-top: 5px;
+    background: rgba(0, 0, 0, 0.02);
+    border-radius: 4px;
+}
+
+.ghost {
+    opacity: 0.4;
+    background: #e1f5fe !important;
+    border: 1px dashed #03a9f4 !important;
+}
+
+.chosen-drag {
+    opacity: 1;
+}
+
+.toast-container {
+    z-index: 1060;
+}
+
+.item-settings {
+    margin-top: -2px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-top: none;
+    z-index: 1;
+    position: relative;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}

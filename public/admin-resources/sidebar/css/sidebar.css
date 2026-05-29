@@ -1,0 +1,94 @@
+.sidebar {
+    transition: width 0.2s ease-in-out;
+}
+
+.sidebar-collapsed {
+    width: 60px !important;
+}
+
+.sidebar-collapsed .nav-item-text span,
+.sidebar-collapsed #collapse-menu span,
+.sidebar-collapsed .nav-link .bi-chevron-down,
+.sidebar-collapsed .nav-link::after,
+.sidebar-collapsed .collapse,
+.sidebar-collapsed .collapsing {
+    display: none !important;
+}
+
+.sidebar-collapsed .nav-item-text {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.sidebar-collapsed .nav-link {
+    text-align: center;
+    padding: 10px 0;
+    margin: 2px 5px;
+}
+
+.sidebar-collapsed .nav-link[data-bs-toggle="collapse"] {
+    cursor: pointer;
+}
+
+.sidebar-collapsed .nav-link i {
+    margin-right: 0 !important;
+    font-size: 1.25rem;
+}
+
+/* Submenu on hover when collapsed */
+.sidebar-collapsed .nav-item {
+    position: relative;
+}
+
+.sidebar-collapsed .nav-item:hover > .collapse {
+    display: block !important;
+    position: fixed;
+    left: 60px;
+    width: 200px;
+    background: #f8f9fa;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    border-radius: 0 5px 5px 0;
+}
+
+.sidebar-collapsed .nav-item:hover > .collapse .nav {
+    margin-left: 0 !important;
+}
+
+.sidebar-collapsed .nav-item:hover > .collapse .nav-link {
+    text-align: left;
+    padding: 8px 15px;
+}
+
+/* Adjust main content when sidebar is collapsed */
+.content-expanded {
+    margin-left: 60px !important;
+    width: calc(100% - 60px) !important;
+}
+
+#collapse-menu {
+    border-top: 1px solid rgba(0, 0, 0, .1);
+    margin-top: 10px;
+    cursor: pointer;
+    background: #f8f9fa;
+    z-index: 101;
+}
+
+.sidebar-collapsed #collapse-menu {
+    text-align: center;
+    padding: 15px 0 !important;
+}
+
+.sidebar-collapsed #collapse-menu i {
+    margin-right: 0 !important;
+}
+
+.sidebar-collapsed .sidebar-version {
+    text-align: center;
+    padding: 10px 0 !important;
+    font-size: 0.65rem;
+    overflow: hidden;
+    padding-left: 2px !important;
+    padding-right: 2px !important;
+}

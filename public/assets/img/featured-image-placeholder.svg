@@ -1,0 +1,17 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="800" height="600" fill="#F8F9FA"/>
+    <rect x="0.5" y="0.5" width="799" height="799" stroke="#DEE2E6"/>
+    <g opacity="0.4">
+        <path d="M440 330C440 352.091 422.091 370 400 370C377.909 370 360 352.091 360 330C360 307.909 377.909 290 400 290C422.091 290 440 307.909 440 330Z"
+              fill="#ADB5BD"/>
+        <path
+            d="M400 220C350.294 220 310 260.294 310 310V450H490V310C490 260.294 449.706 220 400 220ZM460 420H340V310C340 276.863 366.863 250 400 250C433.137 250 460 276.863 460 310V420Z"
+            fill="#ADB5BD"/>
+        <path d="M260 200V400L340 320L420 400L540 280L660 400V200H260Z" fill="#E9ECEF" opacity="0.5"/>
+        <rect x="250" y="180" width="300" height="240" rx="4" stroke="#ADB5BD" stroke-width="2"/>
+        <circle cx="320" cy="240" r="25" fill="#ADB5BD"/>
+        <path d="M251 380L340 290L410 360L510 260L549 299V419H251V380Z" fill="#ADB5BD"/>
+    </g>
+    <text x="50%" y="480" font-family="Arial, sans-serif" font-size="24" fill="#ADB5BD" text-anchor="middle" font-weight="bold">ValPress</text>
+    <text x="50%" y="515" font-family="Arial, sans-serif" font-size="18" fill="#CED4DA" text-anchor="middle">Featured Image Placeholder</text>
+</svg>

@@ -22,7 +22,8 @@ class UserSeeder extends Seeder
             $user = User::query()->firstOrCreate(
                 [ 'email' => $userData[ 'email' ] ],
                 [
-                    'password' => Hash::make( 'password' ),
+                    'name' => $userData[ 'name' ],
+                    'password' => Hash::make( $userData[ 'password' ] ),
                     'email_verified_at' => now(),
                 ]
             );

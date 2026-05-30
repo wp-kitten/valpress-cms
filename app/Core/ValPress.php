@@ -15,7 +15,7 @@ use Illuminate\Support\Facades\View;
 
 class ValPress
 {
-    public const VERSION = '0.3';
+    public const VERSION = '0.4';
     public const TYPE_PLUGIN = 'plugin';
     public const TYPE_THEME = 'theme';
 
